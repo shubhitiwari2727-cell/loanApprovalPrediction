@@ -1,0 +1,21 @@
+Loan_ID,Gender,Married,Dependents,Education,Self_Employed,ApplicantIncome,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History,Property_Area
+LP000051,Female,No,3+,Graduate,No,7007,5479,397,180,0.0,Semiurban
+LP000052,Male,Yes,3+,Graduate,Yes,12030,3511,119,180,0.0,Urban
+LP000053,Female,No,2,Graduate,No,6855,2764,244,180,1.0,Semiurban
+LP000054,Male,No,0,Graduate,No,5173,5325,85,120,0.0,Urban
+LP000055,Male,Yes,0,Graduate,Yes,3568,3879,392,360,0.0,Semiurban
+LP000056,Female,No,1,Graduate,Yes,6596,885,346,360,1.0,Rural
+LP000057,Female,No,1,Graduate,Yes,3169,5711,204,120,0.0,Rural
+LP000058,Male,No,3+,Not Graduate,Yes,9789,5304,224,360,1.0,Semiurban
+LP000059,Male,No,2,Not Graduate,Yes,8635,1442,317,120,1.0,Rural
+LP000060,Female,No,3+,Not Graduate,No,5522,6805,94,180,1.0,Urban
+LP000061,Female,No,2,Graduate,No,6825,1489,299,360,1.0,Semiurban
+LP000062,Female,No,2,Graduate,Yes,2902,1977,258,180,0.0,Rural
+LP000063,Female,No,3+,Graduate,Yes,6320,1815,257,120,0.0,Semiurban
+LP000064,Female,No,2,Not Graduate,No,7264,5757,282,180,1.0,Semiurban
+LP000065,Male,Yes,1,Not Graduate,Yes,13671,4389,144,360,0.0,Rural
+LP000066,Female,No,2,Graduate,Yes,6353,1863,234,360,1.0,Urban
+LP000067,Male,No,0,Graduate,No,12926,7733,114,120,1.0,Urban
+LP000068,Male,No,3+,Not Graduate,No,7082,1510,76,180,1.0,Urban
+LP000069,Male,No,3+,Graduate,Yes,3985,1222,338,180,0.0,Urban
+LP000070,Male,No,1,Not Graduate,No,8753,2435,351,180,1.0,Rural
